@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="scan_background">#0D1117</color>
+    <color name="scan_panel">#F7F8FA</color>
+    <color name="scan_primary">#0B6E69</color>
+    <color name="scan_primary_dark">#084D49</color>
+    <color name="scan_warning">#D64545</color>
+    <color name="scan_text">#17202A</color>
+    <color name="scan_muted">#687385</color>
+    <color name="scan_overlay">#99000000</color>
+</resources>
